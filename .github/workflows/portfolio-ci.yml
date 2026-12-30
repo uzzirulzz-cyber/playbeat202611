@@ -1,0 +1,15 @@
+name: Portfolio CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  portfolio-ci:
+    uses: uzzirulzz-cyber/always-on-service/.github/workflows/portfolio-reusable-ci.yml@b6050536046960c3145f638fc5dfc60c6740879a
+    with:
+      timeout_minutes: 30
